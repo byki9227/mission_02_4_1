@@ -1,0 +1,22 @@
+---
+description: Default GitHub commit identity for mission_02_4_1
+alwaysApply: true
+---
+
+# Git Commit Identity (this project)
+
+Default GitHub identity for **mission_02_4_1**:
+
+- **GitHub ID:** `byki9227`
+- **Email:** `byki9227@gmail.com`
+
+When committing, propose this identity and wait for confirmation before `git commit`.
+Do **not** change global/local `git config`. Use per-commit env vars after confirmation:
+
+```powershell
+$env:GIT_AUTHOR_NAME="byki9227"
+$env:GIT_AUTHOR_EMAIL="byki9227@gmail.com"
+$env:GIT_COMMITTER_NAME="byki9227"
+$env:GIT_COMMITTER_EMAIL="byki9227@gmail.com"
+git commit -m "..."
+```
